@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Naše stanice</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="kontakty.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Naše stanice</a>
+
+        <button class="navbar-toggler bg-light" type="button"
+            data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="index.html">Domů</a>
+                <a class="nav-link" href="#kontakty">Kontakty</a>
+                <a class="nav-link" href="#adresa">Adresa</a>
+                <a class="nav-link" href="#formular">Formulář</a>
+                <a class="nav-link" href="#dokumenty">Dokumenty</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<section class="container">
+    <h1>Kontaktujte nás</h1>
+    <p>Máte zájem o naše mláďata? Neváhejte nás kontaktovat.</p>
+</section>
+
+<section class="container" id="kontakty">
+    <h1>Kontaktní údaje</h1>
+
+    <div class="row">
+        <div class="col-md-6">
+            <h4>Telefon a e-mail</h4>
+            <p>Telefon: +420 123 456 789</p>
+            <p>E-mail: info@nasestanice.cz</p>
+        </div>
+
+        <div class="col-md-6">
+            <h4>Sociální sítě</h4>
+            <p>Facebook:<a href="https://www.facebook.com/profile.php?id=61596699286187&__cft__[0]=AZjA3ePymIwW1zrJa9RpC8K5_3F31ZQTTFIP9Un5cW_vXvkh3YtdlZ1X33Eaog4UQFZ0unI7icVzYyVbRN27ridHLpMNn0OXs5kKkwACR5s5Zu8aGWECfT1SvY-fQsTVh-bMV6o_wN6F_aiO5e_abAXL2XLlPnrBYg51p-XFKkTGXPBWZiE9-6cKkNpX2r0qn41tEWDPXA&__tn__=%2CdC%2CP-R" target="_blank"> Naše stanice</a></p>
+            <p>Instagram:<a href="https://www.instagram.com/nasestanice?evlk=MW9iNmlzcnJ5dTl3bg==" target="_blank"> @nasestanice</a></p>
+        </div>
+    </div>
+
+    <h4>Provozní doba</h4>
+    <p>Pondělí – pátek: 9:00–17:00</p>
+    <p>Sobota: 10:00–14:00</p>
+    <p>Neděle: Zavřeno</p>
+</section>
+
+<section class="container" id="adresa">
+    <h1>Kde nás najdete</h1>
+
+    <div class="row">
+        <div class="col-md-6">
+            <h4>Adresa</h4>
+            <p>Město: Ostrava</p>
+            <p>Adresa: Hlavní 123, Ostrava</p>
+            <p>Parkování je možné před areálem.</p>
+        </div>
+
+        <div class="col-md-6">
+            <h4>Pravidla návštěvy</h4>
+            <p>Návštěvu si domluvte předem.</p>
+            <p>Prosíme o dodržování čistoty a klidu.</p>
+            <p>Ke zvířatům přistupujte podle pokynů chovatele.</p>
+        </div>
+    </div>
+</section>
+
+<section class="container" id="formular">
+    <h1>Formulář pro zájemce</h1>
+
+    <form>
+        <label>Jméno:</label>
+        <input type="text" class="form-control mb-3" placeholder="Vaše jméno" required>
+
+        <label>E-mail:</label>
+        <input type="email" class="form-control mb-3" placeholder="Váš e-mail" required>
+
+        <label>Telefon:</label>
+        <input type="tel" class="form-control mb-3" placeholder="Telefon">
+
+        <label>O co máte zájem?</label>
+        <select class="form-control mb-3">
+            <option>Vyberte možnost</option>
+            <option>Dostupné mládě</option>
+            <option>Plánovaný vrh</option>
+        </select>
+
+        <label>Máte zkušenosti s chovem?</label>
+        <select class="form-control mb-3">
+            <option>Vyberte možnost</option>
+            <option>Ano</option>
+            <option>Ne</option>
+        </select>
+
+        <label>Jaké podmínky máte pro zvíře?</label>
+        <input type="text" class="form-control mb-3" placeholder="Vaše odpověď">
+
+        <label>Proč máte o mládě zájem?</label>
+        <input type="text" class="form-control mb-3" placeholder="Vaše odpověď">
+
+        <p>
+            <input type="checkbox" required>
+            Souhlasím se zpracováním osobních údajů.
+        </p>
+
+        <button type="submit" class="btn btn-warning">Odeslat</button>
+    </form>
+</section>
+
+<section class="container" id="dokumenty">
+    <h1>Dokumenty ke stažení</h1>
+
+    <div class="card">
+        <div class="card-body">
+            <h4>Kupní smlouva</h4>
+            <p>Vzor kupní smlouvy.</p>
+            <a href="pdf/smlouva.pdf">Stáhnout</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-body">
+            <h4>Chovatelský řád</h4>
+            <p>Pravidla našeho chovu.</p>
+            <a href="pdf/rad.pdf">Stáhnout</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-body">
+            <h4>Checklist výbavy</h4>
+            <p>Seznam potřebných věcí pro mládě.</p>
+            <a href="pdf/vybava.pdf">Stáhnout</a>
+        </div>
+    </div>
+</section>
+
+<section class="container">
+    <h1>Co bude dál?</h1>
+    <p>Po odeslání formuláře si přečteme vaše údaje a ozveme se vám.</p>
+    <p>Odpovídáme většinou do 2 pracovních dnů telefonicky nebo e-mailem.</p>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
