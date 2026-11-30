@@ -11,7 +11,7 @@
 
         .uvod {
             font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-            background-image:url("images/1000010414.jpg");
+            background-image:src="images/1000010414.jpg";
             color: rgb(255, 255, 255);
             padding: 195px 0
             
